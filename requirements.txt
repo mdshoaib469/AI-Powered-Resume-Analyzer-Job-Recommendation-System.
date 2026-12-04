@@ -1,0 +1,10 @@
+
+Flask
+Flask-SQLAlchemy
+PyMuPDF
+scikit-learn
+nltk
+pandas
+numpy
+matplotlib
+Werkzeug
